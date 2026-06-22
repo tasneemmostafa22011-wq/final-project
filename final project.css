@@ -1,0 +1,107 @@
+.navbar{
+    background-color: orangered;
+    font-size: 15px;
+    letter-spacing: 7px;
+}
+.form-control {
+    width: 400px;
+}
+.jumbotron {
+    padding: 100px;
+    background-color: orangered;
+    color: white;
+}
+#about {
+    margin-left: 50px;
+}
+.logo {
+    color: orangered;
+    font-size: 200px;
+}
+.bg-gray {
+    background-color: rgb(228, 226, 226);
+    padding: 40px;
+    margin-top: 50px;
+}
+.text {
+    font-size: 15px;
+    color: grey;
+    line-height: 30px;
+}
+h4 {
+    line-height: 30px;
+}
+.logo-1 {
+    font-size: 70px;
+    color: orangered;
+}
+.bg-1 {
+    background-color: rgb(241, 241, 241);
+}
+#image-1 {
+    width: 100%;
+    height: 50%;
+}
+#image-2 {
+    width: 100%;
+    height: 50%;
+}
+#image-3 {
+    width: 100%;
+    height: 50%;
+}
+.text-2 {
+    color: grey;
+}
+.div-3 {
+    height: 250px;
+    padding: 70px;
+}
+.logo-2 {
+    color: rgb(255, 69, 1);
+}
+.carousel-indicators li.active {
+    background-color: orangered;
+}
+.carousel-indicators li {
+    border-color: orangered;
+}
+.panel-1 {
+    background-color: orangered;
+    color: white;
+    padding-top: 10px;
+}
+.panel-body {
+    background-color: white;
+    color: grey;
+    font-size: 15px;
+}
+.panel-footer {
+    background-color: white;
+    color: grey;
+    font-size: 15px;
+}
+.panel-footer .btn {
+    background-color: orangered;
+    color: white;
+}
+#CONTACT {
+    background-color: rgb(241, 241, 241);
+}
+.logo-3 {
+    color: grey;
+    font-size: 15px;
+    text-align: left;
+}
+.btn-2 {
+    margin-left: 90%;
+}
+.bg-5 {
+    background-image: url(https://png.pngtree.com/background/20250125/original/pngtree-aerial-view-of-the-street-intersection-with-cars-driving-down-the-picture-image_15509667.jpg);
+    background-size: cover;
+    height: 100%;
+}
+.logo-7 {
+    color: rgb(255, 69, 1);
+    font-size: 20px;
+}
